@@ -1,0 +1,20 @@
+[project]
+name = "w2s-reward-ood"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "loguru>=0.7.3",
+    "nvidia-ml-py>=13.590.48",
+    "peft==0.18.1",
+    "pot>=0.9.6.post1",
+    "python-dotenv>=1.2.1",
+    "transformers==4.57.1",
+    "trl==0.27.0",
+    "wandb>=0.24.2",
+]
+[project.optional-dependencies]
+viz = [
+    "matplotlib>=3.10.0",
+]
